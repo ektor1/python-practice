@@ -13,6 +13,7 @@ def construct_pascals_triangle(n: int) -> None:
             print(val, end = " ")
         print()
 
+
 def get_triangle_cell(n: int, k: int) -> int:
     """Calculate value at position (n, k)"""
     if k > n:
